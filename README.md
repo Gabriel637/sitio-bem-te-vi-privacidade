@@ -1,8 +1,8 @@
 # Política de Privacidade
 
-Sítio Bem-te-vi · em vigor desde 30 de dezembro de 2026
+Lago Azul · em vigor desde 30 de dezembro de 2026
 
-**O Sítio Bem-te-vi não coleta, não envia e não vende dados pessoais. O seu progresso fica guardado no seu aparelho.**
+**O Lago Azul não coleta, não envia e não vende dados pessoais. O seu progresso fica guardado no seu aparelho.**
 
 ## O que o jogo guarda
 
@@ -38,9 +38,9 @@ Dúvidas sobre privacidade podem ser enviadas pela [página de contato no GitHub
 
 # Privacy Policy
 
-Sítio Bem-te-vi · effective December 30, 2026
+Lago Azul · effective December 30, 2026
 
-**Sítio Bem-te-vi does not collect, send or sell personal data. Your progress is stored on your device.**
+**Lago Azul does not collect, send or sell personal data. Your progress is stored on your device.**
 
 ## What the game stores
 
